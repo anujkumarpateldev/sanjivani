@@ -1,0 +1,54 @@
+{
+  "login": {
+    "title": "Login",
+    "phone": "Mobile Number",
+    "sendOtp": "Send OTP",
+    "verifyOtp": "Verify OTP",
+    "otp": "Enter OTP"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "todayOpd": "Today OPD",
+    "waiting": "Waiting",
+    "revenue": "Today Revenue",
+    "followUps": "Follow-ups"
+  },
+  "patients": {
+    "title": "Patients",
+    "new": "New Patient",
+    "search": "Search by name or phone",
+    "name": "Full Name",
+    "phone": "Mobile Number",
+    "dob": "Date of Birth",
+    "gender": "Gender",
+    "allergies": "Allergies",
+    "chronic": "Chronic Conditions"
+  },
+  "consultation": {
+    "title": "Consultation",
+    "complaint": "Chief Complaint",
+    "vitals": "Vitals",
+    "diagnosis": "Diagnosis",
+    "notes": "Examination Notes",
+    "followUp": "Follow-up Date"
+  },
+  "prescription": {
+    "title": "Prescription",
+    "medicines": "Medicines",
+    "advice": "Advice",
+    "save": "Save",
+    "sendWhatsapp": "Send via WhatsApp",
+    "download": "Download PDF"
+  },
+  "appointments": {
+    "title": "Appointments"
+  },
+  "billing": {
+    "title": "Billing",
+    "amount": "Amount",
+    "markPaid": "Mark as Paid"
+  },
+  "settings": {
+    "title": "Settings"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "login": {
+    "title": "लॉगिन करें",
+    "phone": "मोबाइल नंबर",
+    "sendOtp": "OTP भेजें",
+    "verifyOtp": "OTP सत्यापित करें",
+    "otp": "OTP दर्ज करें"
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "todayOpd": "आज OPD",
+    "waiting": "प्रतीक्षारत",
+    "revenue": "आज की आय",
+    "followUps": "फॉलो-अप"
+  },
+  "patients": {
+    "title": "मरीज",
+    "new": "नया मरीज",
+    "search": "नाम या नंबर खोजें",
+    "name": "पूरा नाम",
+    "phone": "मोबाइल नंबर",
+    "dob": "जन्म तिथि",
+    "gender": "लिंग",
+    "allergies": "एलर्जी",
+    "chronic": "पुरानी बीमारियाँ"
+  },
+  "consultation": {
+    "title": "परामर्श",
+    "complaint": "मुख्य शिकायत",
+    "vitals": "जीवन संकेत",
+    "diagnosis": "निदान",
+    "notes": "परीक्षण नोट्स",
+    "followUp": "फॉलो-अप तिथि"
+  },
+  "prescription": {
+    "title": "पर्चा",
+    "medicines": "दवाइयाँ",
+    "advice": "सलाह",
+    "save": "सहेजें",
+    "sendWhatsapp": "WhatsApp पर भेजें",
+    "download": "PDF डाउनलोड करें"
+  },
+  "appointments": {
+    "title": "अपॉइंटमेंट"
+  },
+  "billing": {
+    "title": "बिलिंग",
+    "amount": "राशि",
+    "markPaid": "भुगतान चिह्नित करें"
+  },
+  "settings": {
+    "title": "सेटिंग"
+  }
+}
